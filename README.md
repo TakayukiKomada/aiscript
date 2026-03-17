@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19066819.svg)](https://doi.org/10.5281/zenodo.19066819)
 # AISCRIPT v3.3
 
 A programming language designed for LLM code generation. Trades syntactic verbosity for semantic contracts and intent verification.
