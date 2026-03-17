@@ -1,0 +1,8 @@
+task,py_tokens,ais_tokens,py_chars,ais_chars,token_reduction,char_reduction
+typed_add,18,13,48,28,27.8%,41.7%
+typed_clamp,64,47,209,113,26.6%,45.9%
+declare_sort,130,88,401,228,32.3%,43.1%
+pipe_transform,56,47,163,104,16.1%,36.2%
+typed_bsearch,129,90,420,234,30.2%,44.3%
+pipe_array,57,57,185,105,0.0%,43.2%
+TOTAL,454,342,1426,812,24.7%,43.1%

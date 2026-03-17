@@ -1,0 +1,12 @@
+task,py_tokens,ais_tokens,pyc_tokens,aisc_tokens,contracts
+fizzbuzz,59,43,105,60,3
+binary_search,84,59,136,83,3
+fibonacci,30,24,65,40,3
+bubble_sort,68,62,97,71,2
+factorial,26,21,61,37,3
+max_element,53,41,89,44,2
+is_palindrome,43,37,64,49,2
+sum_array,27,20,67,31,2
+reverse_array,36,30,59,42,2
+gcd,33,27,68,43,3
+TOTAL,459,364,811,500,25

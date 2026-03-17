@@ -1,0 +1,7 @@
+task,python_tokens,aiscript_tokens,python_contract_tokens,aiscript_contract_tokens,python_pass,aiscript_pass,python_contract_pass,aiscript_contract_pass
+fizzbuzz,86,57,165,80,1,1,1,1
+factorial,38,26,78,51,1,1,1,1
+max_element,64,45,90,63,1,1,1,1
+gcd,39,36,103,85,1,1,1,1
+sum_array,37,31,82,48,1,1,1,1
+TOTAL,264,195,518,327,5,5,5,5
